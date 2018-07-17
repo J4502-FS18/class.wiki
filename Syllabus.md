@@ -114,7 +114,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 
 #### Attendance
-Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, we will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-fs16/class/wiki/Assignment-%230:-Participation)
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, we will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-fs18/class/wiki/Assignment-%230:-Participation)
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
