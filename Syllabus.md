@@ -45,7 +45,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |1|Aug. 21|Intro to course, review syllabus and go over course expectations and design examples.||
 |1|Aug. 23|Introduce semester projects, introduce HTML.|[Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |2|Aug. 28|Continue HTML||
-|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/j4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website) [Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website) and [Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
 |3|Sept. 4|CSS||
 |3|Sept. 6|CSS|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
 |4|Sept. 11|Color and Contrast||
@@ -80,8 +80,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--Date--|Assignment Name and Link|Points Possible|
 |--------|--------------------------------------|------|
 |Aug. 24|[A1: Slack and Github](https://github.com/J4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Sept. 1|[A2: Your first site](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Aug. 31|[A3: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|10|
+|Aug. 31|[A2: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)|10|
+|Sept. 1|[A3: Your first site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website)|25|
 |Sept. 6|[A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
 |Sept. 17|[A5: Styles, type and color](https://github.com/J4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|50|
 |Sept. 20|[A6: Creative brief and style guide](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|

@@ -2,8 +2,8 @@
 
 * [A0: Participation](https://github.com/j4502-fs18/class/wiki/Assignment-%230:-Participation)
 * [A1: Join Slack and Github](https://github.com/j4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)
-* [A2: Your first website](https://github.com/j4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)
-* [A3: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)
+* [A2: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)
+* [A3: Your first website](https://github.com/j4502-fs18/class/wiki/Assignment-%233:-Build-Your-First-Website)
 * [A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)
 * [A5: Styles, type and color](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)
 * [A6: Creative Brief and Style Guide](https://github.com/j4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)
