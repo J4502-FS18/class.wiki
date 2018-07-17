@@ -58,20 +58,20 @@ We'll be using Slack to facilitate communication about the class, but important 
 |7|Oct. 4|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-Flexbox)|
 |8|Oct. 9|Workday for first drafts||
 |8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
-|9|Oct. 16|xxx||
-|9|Oct. 18|xxx||
-|10|Oct. 23| xxx||
-|10|Oct. 25|xxx||
-|11|Oct. 30|CSS Grid and CSS media queries||
-|11|Nov. 1|Advanced Grid|[Grid](https://github.com/J4502-fs18/class/wiki/Assignment-%2311:-Grid)|
-|12|Nov. 6|Javascript||
-|12|Nov. 8|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
-|13|Nov. 13|Work day for second drafts|
-|13|Nov. 15|Present second drafts.|[Second drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|
+|9|Oct. 16|Grid Layout||
+|9|Oct. 18|Introduction to Grid (CSS Specification)||
+|10|Oct. 23|Advanced CSS Grid||
+|10|Oct. 25|CSS Grid and CSS Media Queries|[Grid Assignment](https://github.com/J4502-FS18/class/wiki/Assignment-%2311:-Grid)|
+|11|Oct. 30|Javascript||
+|11|Nov. 1|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|12|Nov. 6|Work day for second drafts||
+|12|Nov. 8|Present second drafts|[Second drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|
+|13|Nov. 13|Panel of journalists/alums|
+|13|Nov. 15|Data, mapping, new tools from Google news|[Second draft critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
 |XX|Week of Nov. 19|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 29|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2315:-Data-and-Mapping)|
-|15|Dec. 4|TBA||
+|14|Nov. 27|xxx|||
+|14|Nov. 29|xxx||
+|15|Dec. 4|xxx||
 |15|Dec. 6|Evaluations, workday, wrapups||
 |Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs18/class/wiki/Final-Project)|
 
