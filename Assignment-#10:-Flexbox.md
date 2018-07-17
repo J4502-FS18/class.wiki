@@ -29,7 +29,7 @@ Total: 40 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
-Send your link from Github Pages to Rob and Elizabeth via DM on Slack.
+Send your link from Github Pages to Canvas.
 
 If you have any questions at all, feel free to ask. :+1:
 

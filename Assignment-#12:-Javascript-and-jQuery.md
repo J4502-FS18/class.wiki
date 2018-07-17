@@ -36,7 +36,7 @@ Total: 20 points
 
 ###Turning it in
 
-Send your link from Github Pages to Rob and Elizabeth via DM on Slack.
+Send your link from Github Pages on Canvas.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 

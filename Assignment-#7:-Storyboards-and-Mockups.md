@@ -33,13 +33,13 @@ On letter-sized paper, print out/scan/generate:
 3. Your designed mockups. You should have at least two (a home page and at least one interior page) that are fully designed and show attention paid to the colors, the images, the display type. Think about the tone you're trying to convey. **You need to have home and interior page mockups for both mobile and desktop.**
 4. Include a one-page statement (seriously, one page max) telling us why you chose to tell the story the way you did. What did you highlight and why? What extra information did you include? What influenced your design decisions?
 5. Make sure you have included both phone-sized storyboards and mockups (don't worry about the exact size of the phone, just something that's phone-sized) and traditional desktop sized storyboards. You can find all sorts of sketch templates [at sites such as this one](http://sneakpeekit.com/).
-6. Make the above into one PDF. 
+6. Make the above into one PDF.
 
 **In your statement, you must include the one-sentence mission of your site (this should answer “What story are you trying to tell?”)**
 
 * Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
 
-* Upload the PDF to Slack and @ Elizabeth and Rob. One of us will :+1: you to tell you we got it.
+* Upload the PDF to Canvas
 
 * If you're not comfortable with sketching on paper, you can use a sketching app like [Draw.io](https://www.draw.io).
 
@@ -62,4 +62,4 @@ Total: 75 points
 
 ### tl;dr:
 
-Sketch out the design for your site, storyboard the paths through it, make mockups for a home page and an interior page, write a one-page brief about it, and turn it in on Slack. Worth 75 points, 7.5 percent of your semester grade.  
+Sketch out the design for your site, storyboard the paths through it, make mockups for a home page and an interior page, write a one-page brief about it, and turn it in on Canvas. Worth 75 points, 7.5 percent of your semester grade.  

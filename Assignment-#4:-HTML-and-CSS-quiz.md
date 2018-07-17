@@ -1,10 +1,10 @@
 ## Overview
 
-This assignment will check your knowledge of HTML and CSS, so we can make sure you understand the underlying concepts behind HTML and CSS. 
+This assignment will check your knowledge of HTML and CSS, so we can make sure you understand the underlying concepts behind HTML and CSS.
 
 ### Due date
 
-Due in class Sept. 13/14
+Due in class Sept. 6
 
 ### Points possible
 
@@ -16,4 +16,4 @@ Check back for the Canvas quiz
 
 ### Grading:
 
-25 points 
+25 points

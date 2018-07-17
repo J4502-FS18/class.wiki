@@ -19,7 +19,7 @@ Here are the assignments. Remember this is an individual assignment, but we're a
 
 Here are the class project websites:
 
-**Rob's class:** 
+**Rob's class:**
 
 *TBA
 
@@ -53,7 +53,7 @@ Don't:
 
 Write your critique on [Medium](https://medium.com), or your personal blog if you have one, and include screenshots of your process. Be sure to include the URL of the project you tested. If you have other suggested sites to look at, or solutions to try, include those as well.
 
-Send your link to Rob and Elizabeth via DM on Slack.
+Send your link to Canvas.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 

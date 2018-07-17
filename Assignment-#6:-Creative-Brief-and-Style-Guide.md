@@ -13,9 +13,7 @@ This assignment is due by 5 p.m. on Thursday, Sept. 20.
 - Create *one* creative brief and style guide per team.
 - Must be in .PDF format
 - Must be named in this format: "group-name-A6.pdf", where group-name is your group's name.
-- Upload that .PDF to your team's Slack Channel
-- @ Rob and Elizabeth to make sure we see it
-- One of us will :+1: it to let you know we've seen it
+- Upload that .PDF to Canvas
 
 Feel free to **customize** this to your project needs. We are grading you on the extent that your team has thought through design decisions and has a plan to implement. We are _not_ grading you on using a cookie cutter template.
 
@@ -40,7 +38,7 @@ A great **style guide** covers design specifics:
 - logo (probably not needed in this project)
 
 
-We've added an [ongoing list](https://github.com/J4502-ss17/class/wiki/Class-Resources-List) of resources/examples.
+We've added an [ongoing list](https://github.com/J4502-fs18/class/wiki/Class-Resources-List) of resources/examples.
 
 ***
 

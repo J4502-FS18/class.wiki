@@ -23,7 +23,7 @@ You will need:
 
 * to use only one external stylesheet for your site styles (note: you can use a secondary stylesheet if you're using a pre-made grid system or something similar, we'll go over any exceptions);
 
-* to turn in a one-page design statement about what changed between this draft and other designs; 
+* to turn in a one-page design statement about what changed between this draft and other designs;
 
 * to submit the project in the spirit of accepting thoughtful feedback.
 
@@ -41,7 +41,7 @@ You'll need to build a home page, an index page that includes links to all the c
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in.
 
-**Update to clarify:** You'll need to turn in your one-page statement by class time (2 p.m.) to us on Slack. Just upload it to your channel and @ Elizabeth and Rob to let us know you got it. Please include your site link in the statement.
+**Update to clarify:** You'll need to turn in your one-page statement by class time to us on Canvas. Please include your site link in the statement.
 
 ### Journalism, organization and design:
 
