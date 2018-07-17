@@ -28,10 +28,10 @@ If it weren't for Slack, I would have no idea who this person is. He didn't cont
 
 ### When is this due?
 
-By our final time. (7:30 a.m. Dec. 14 for Elizabeth's class)
+By our final time.
 
 ### How should we submit it?
 
-**Please save with this naming convention: YourLastname_GroupName.** Otherwise we just get a ton of "eval.pdf" filenames. 
+**Please save with this naming convention: YourLastname_GroupName.** Otherwise we just get a ton of "eval.pdf" filenames.
 
-You can send it in a DM to Elizabeth and Rob on Slack, or via email to Elizabeth and Rob. Please make sure to not send it to the rest of your group, for obvious reasons. 
+Turn it in on the Canvas site. Please make sure to not send it to the rest of your group, for obvious reasons. 
