@@ -69,15 +69,15 @@ We'll be using Slack to facilitate communication about the class, but important 
 |13|Nov. 13|Panel of journalists/alums|
 |13|Nov. 15|Data, mapping, new tools from Google news|[Second draft critiques](https://github.com/j4502-fs18/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
 |XX|Week of Nov. 19|Thanksgiving break. No class|:poultry_leg:||
-|14|Nov. 27|xxx|||
-|14|Nov. 29|xxx||
-|15|Dec. 4|xxx||
-|15|Dec. 6|Evaluations, workday, wrapups||
+|14|Nov. 27|It's About Ethics in Web Design||
+|14|Nov. 29|tba||
+|15|Dec. 4|Workday for final draft||
+|15|Dec. 6|Evaluations, wrapups||
 |Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs18/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
-|--Date--|Assignment Due by 5 p.m. (Central)|Points|
+|--Date--|Assignment Name and Link|Points Possible|
 |--------|--------------------------------------|------|
 |Aug. 25|[A1: Slack and Github](https://github.com/J4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 1|[A2: Your first site](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
