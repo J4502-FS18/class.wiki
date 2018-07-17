@@ -55,9 +55,9 @@ We'll be using Slack to facilitate communication about the class, but important 
 |6|Sept. 25|Usability and Accessibility||
 |6|Sept. 27|Workday for storyboards and mockup|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups) Next week:[Usability Study](https://github.com/J4502-FS18/class/wiki/Assignment-%238:-Usability-Study)|
 |7|Oct. 2|Intro to Flexbox||
-|7|Oct. 4|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-Flexbox)|
+|7|Oct. 4|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-Flexbox)|
 |8|Oct. 9|Workday for first drafts||
-|8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|
+|8|Oct. 11|Present first drafts|[First drafts](https://github.com/j4502-fs18/class/wiki/Assignment-%2310:-First-Drafts)|
 |9|Oct. 16|Grid Layout||
 |9|Oct. 18|Introduction to Grid (CSS Specification)||
 |10|Oct. 23|Advanced CSS Grid||
@@ -87,8 +87,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Sept. 20|[A6: Creative brief and style guide](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
 |Sept. 27|[A7: Storyboards and Mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
 |Oct. 1|[A8: Usability study](https://github.com/J4502-fs18/class/wiki/Assignment-%238:-Usability-Study)|100|
-|Oct. 11|[A9: First Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%239:-First-Drafts)|75|
-|Oct. 8|[A10: Flexbox](https://github.com/J4502-fs18/class/wiki/Assignment-%2310:-Flexbox) |50|
+|Oct. 8|[A19: Flexbox](https://github.com/J4502-fs18/class/wiki/Assignment-%239:-Flexbox) |50|
+|Oct. 11|[A10: First Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%2310:-First-Drafts)|75|
 |Oct. 29|[A11: Grid](https://github.com/J4502-fs18/class/wiki/Assignment-%2311:-Grid)|50|
 |Nov. 5|[A12: Javascript](https://github.com/J4502-fs18/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |Nov. 8|[A13: Second Drafts](https://github.com/J4502-fs18/class/wiki/Assignment-%2313:-Second-Drafts)|75|
