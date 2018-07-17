@@ -4,7 +4,7 @@ This assignment will show us that you can use the CSS Grid layout specification 
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Nov. 3
+This is due by noon on Monday, Oct. 29
 
 ### Points possible
 
