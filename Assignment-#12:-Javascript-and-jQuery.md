@@ -4,7 +4,7 @@ This assignment will show us that you can use Javascript (either vanilla JS or j
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Nov. 10.
+This is due by noon on Monday, Nov. 5.
 
 ### Points possible
 
