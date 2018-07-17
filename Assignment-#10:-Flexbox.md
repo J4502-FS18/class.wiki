@@ -4,7 +4,7 @@ This assignment will teach you how to implement Flexbox to make your site's navi
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Oct. 27.
+This is due by noon on Monday, Oct. 8.
 
 ### Points possible
 
