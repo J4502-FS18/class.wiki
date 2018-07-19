@@ -1,6 +1,6 @@
 ## Overview
 
-This is an easy set of points, with only two steps.
+This will set the tone for your group work going forward.
 
 ### Due date
 
@@ -12,7 +12,7 @@ This is due by 5 p.m. on Friday, Aug. 31.
 
 ### Part 1: Meet with your group, in person or on a hangout
 
-Pretty simple -- meet with people, get to know one another. If you're having trouble with scheduling a time to get together, I would recommend [using Doodle](http://doodle.com) to pick a time.
+Pretty simple -- meet with people, get to know one another. If you're having trouble with scheduling a time to get together, we would recommend [using Doodle](http://doodle.com) to pick a time.
 
 ### Part 2: Create your group channel in Slack and repository on Github
 
@@ -20,17 +20,28 @@ Just what it sounds like -- [create a channel](https://slack.zendesk.com/hc/en-u
 
 Also, add a repository for your group on Github.
 
-### Part 3: Set a weekly meeting time
-Try to agree on a weekly hour or so that your group can meet. You won't meet at that time every week, and some weeks will take longer, and you can do some of this asynchronously, but you should be able to look at the syllabus and due dates to see when your assignments will be due. (All the assignments and due dates are currently on the site; if we change due dates we will let you know.)
-
-_Why set this? So you have it on the calendar and won't schedule over it_
-
-### Part 4: Invite us to your channel.
+### Part 3: Invite us to your channel.
 
 Invite Rob and Elizabeth to your channel and @ us on Slack when you do.
 
-You will get your points when you invite us to your channel, before the assignment deadline. 😄
+### Part 4: Write a group contract 
+
+Outline the goals and plans for your team throughout the length of your project. The contract should include the following:
+
+Your weekly meeting time. Set it now so you can all have it in your calendars and don't schedule over it.
+
+How you will communicate. We strongly encourage you to use slack for your group so it is easier for Rob and Elizabeth to jump in to help. Regardless of what you decide, everyone needs to be on board and have the app/information on their phones.
+
+A person responsible for submitting your assignment on Canvas. If your group includes students from both classes, someone for each class will need to submit.
+
+A plan for accountability of team members. How will you handle a lack of communication or lack of contribution by a team member?
+
+A skills assessment. Identify the strengths of your team members so you can delegate work appropriately. Everyone in the group should have a part in coding, but identify who is good at visuals or writing or overall design, etc.
+
+Make sure to list the names of all team members, the name of your slack channel and the name of your Github repository.
+
+Submit your contract as a group via Canvas (only one submission is required). 😄
 
 ### tl;dr:
 
-Meet with your group, jump on Slack, set up a group channel, set a weekly meeting time and send us an invite. Worth 10 points, 1 percent of your semester grade.
+Meet with your group, jump on Slack, set up a group channel, send us an invite, write a group contract and submit via Canvas. Worth 10 points, 1 percent of your semester grade.
