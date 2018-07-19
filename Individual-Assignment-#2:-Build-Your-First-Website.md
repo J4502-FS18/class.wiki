@@ -31,10 +31,10 @@ Total: 25 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
-**Turning it in**: Send your link from Github Pages to Rob and Elizabeth via DM on Slack.
+**Turning it in**: Submit your link from Github Pages in the assignment on Canvas.
 
 If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr:
 
-Build a website, post a picture of yourself on it, push it to GH-Pages, send Rob and Elizabeth a link. Worth 25 points, 2.5 percent of your semester grade.
+Build a website, post a picture of yourself on it, push it to GH-Pages, submit the link via Canvas. Worth 25 points, 2.5 percent of your semester grade.
