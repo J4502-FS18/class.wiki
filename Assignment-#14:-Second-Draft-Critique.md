@@ -59,4 +59,4 @@ Send your link to Canvas.
 
 ### tl;dr:
 
-Critique another group's site, and post your critique on Medium. Worth 25 points, 2.5 percent of your semester grade.
+Critique another group's site, and post your critique on Medium. Worth 35 points, 2.5 percent of your semester grade.
