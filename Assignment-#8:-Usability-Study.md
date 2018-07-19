@@ -62,4 +62,4 @@ Total: 100 points
 
 ### tl;dr:
 
-Pick a local site, write some tests, test with three users, fill out the usability test form, turn it in. Worth 100 points, 10 percent of your semester grade.
+Pick a local site, write some tests, test with three users, fill out the usability test form, turn it in on Canvas. Worth 100 points, 10 percent of your semester grade.
