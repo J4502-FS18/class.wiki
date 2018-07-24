@@ -94,6 +94,7 @@ Here you'll find a list of class resources that will help you through various as
 ## Grid (CSS Specification) 
 - [Grid By Example](https://gridbyexample.com/learn/)
 - [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
+- [Using fr units in CSS Grid](https://ethanmarcotte.com/wrote/fractional/)
 - [CSS Grid Garden](http://cssgridgarden.com)
 - [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
 - [CSS Grid Gotchas and Stumbling Blocks](https://www.smashingmagazine.com/2017/09/css-grid-gotchas-stumbling-blocks/)
