@@ -183,6 +183,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
 - [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
 - [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
+-[Is the US Leaning Red or Blue?](https://www.wired.com/story/is-us-leaning-red-or-blue-election-maps/)
 
 ## Embedding Youtube and Twitter 
 
