@@ -25,6 +25,7 @@ Here you'll find a list of class resources that will help you through various as
 
 - [Inclusive Design (Microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 - [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
+- [‘Never assume anything’: The golden rules for inclusive design](https://www.siliconrepublic.com/companies/henny-swan-inclusive-design)
 - [Getting Started with VoiceOver](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 - [Empathy Prompts](https://empathyprompts.net/)
 - [Designing for Accessibility (SOFLUX)](https://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
