@@ -4,7 +4,7 @@ This will set the tone for your group work going forward.
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Aug. 31. 
+This is due by noon on Tuesday, Sept. 4. 
 
 ### Points possible
 
