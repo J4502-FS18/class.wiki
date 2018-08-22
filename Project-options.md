@@ -1,6 +1,6 @@
 ## Ranking the projects
 
-By 5 p.m. Friday, Aug. 24, send your top three preferences ranked to Rob and Elizabeth via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with us.
+By 8 a.m. Wednesday, Aug. 29, send your top three preferences ranked to Rob and Elizabeth via Slack direct message. If you have a particular reason for interest in the projects you ranked, please share with us.
 
 **Example:**
 
