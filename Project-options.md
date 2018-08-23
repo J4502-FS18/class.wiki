@@ -26,6 +26,8 @@ Our goals, from most to least important, are:
 
 ### Homecoming 
 
+Every year, the Missourian produces a special section in advance of Homecoming. There’s a combination of stories and photos all produced for web and print. The stories are usually about the events for that year’s weekend, some features around people involved in Homecoming, a look at the opponent and some history of Homecoming at MU. We typically publish it online the same way we publish our other sections. This project would propose a template of how to present the content online in a different way that would be useful for visitors to MU Homecoming, alums reading about it from afar and the MU community in Columbia. We also have a lot of advertisers, and the project would need to account for ad spots.
 
 ### Progress Awards 
 
+The Missourian is holding its second annual Progress Awards in December. Last year, we gave out 10 awards to community members that move Columbia forward. There are three elements to the Progress Awards — the nomination process, the awards event and the special section about the winners. This site would create a template to accommodate each of those pieces. Our current site has the nomination form and the stories and photos about the winners. But we don’t highlight the event or even have a landing page that really explains the awards. Also, as we continue to build this, it needs an archive of past winners that we can continue to build on.
