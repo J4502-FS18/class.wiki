@@ -7,11 +7,17 @@ The creator of the course is looking for feedback on navigating and consuming th
 You will open up the links below on your phone and go through the course — how you answer the course questions is irrelevant.
 
 Lesson 1, [Be Conversational](https://da9zu2inyxpcd.cloudfront.net/previews/5afb22681b2d7c787d3930ae-1535061001186/index.html#slide/1)
+
 Lesson 2, [Be considerate](https://da9zu2inyxpcd.cloudfront.net/previews/5b2967bb753484501bd3a8fe-1535376012846/index.html#slide/1) 
+
 Lesson 3, [Be Concise](https://da9zu2inyxpcd.cloudfront.net/previews/5b5a3657ea87e4158dd55d8b-1535057154674/index.html#slide/1)
+
 Lesson 4, [Be Contextual](https://da9zu2inyxpcd.cloudfront.net/previews/5b4e4693a822310bfb936854-1535059492070/index.html#slide/1)
+
 Lesson 5, [Be Chunky](https://da9zu2inyxpcd.cloudfront.net/previews/5b43c085b4e1b9e6c3501e4f-1535058270435/index.html#slide/1)
+
 Lesson 6, [Review](https://da9zu2inyxpcd.cloudfront.net/previews/5b59dea947ffbe4209e5256b-1535058320700/index.html#slide/1)
+
 Lesson 7, [Test](https://da9zu2inyxpcd.cloudfront.net/previews/5b5e02b37f4449814074c7f4-1535053138510/index.html#slide/1) 
 
 You will submit the extra credit by answering these questions in a document.
