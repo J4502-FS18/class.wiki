@@ -10,6 +10,10 @@ This is due by noon on Tuesday, Sept. 4.
 
 10
 
+### Project options 
+
+Due by 8 a.m. Aug. 29 to Rob and Elizabeth. See more: https://github.com/j4502-fs18/class/wiki/Project-options
+
 ### Part 1: Meet with your group, in person or on a hangout
 
 Pretty simple -- meet with people, get to know one another. If you're having trouble with scheduling a time to get together, we would recommend [using Doodle](http://doodle.com) to pick a time.
