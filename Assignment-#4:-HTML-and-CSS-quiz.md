@@ -4,7 +4,7 @@ This assignment will check your knowledge of HTML and CSS, so we can make sure y
 
 ### Due date
 
-Due in class Sept. 6
+Due in class Sept. 11
 
 ### Points possible
 
