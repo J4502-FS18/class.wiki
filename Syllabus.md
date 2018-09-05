@@ -50,7 +50,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |3|Sept. 6|CSS|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
 |4|Sept. 11|Color and Contrast||
 |4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
-|5|Sept. 18|Creative Brief||
+|5|Sept. 18|Creative Brief, Guest speakers in class (see Slack channel)||
 |5|Sept. 20|Storyboarding and Planning|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |6|Sept. 25|Usability and Accessibility||
 |6|Sept. 27|Workday for storyboards and mockup|[Storyboards and mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups) Next week:[Usability Study](https://github.com/J4502-FS18/class/wiki/Assignment-%238:-Usability-Study)|
