@@ -47,8 +47,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |2|Aug. 28|Continue HTML||
 |2|Aug. 30|Github and Atom; build your first website|[First site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website) and [Meet with group](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)|
 |3|Sept. 4|CSS||
-|3|Sept. 6|CSS|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
-|4|Sept. 11|Color and Contrast||
+|3|Sept. 6|CSS||
+|4|Sept. 11|Color and Contrast|[HTML and CSS Quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|
 |4|Sept. 13|Typography|[Type and color assignment](https://github.com/j4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Sept. 18|Creative Brief, Guest speakers in class (see Slack channel)||
 |5|Sept. 20|Storyboarding and Planning|[Creative Brief](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
@@ -82,7 +82,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Aug. 24|[A1: Slack and Github](https://github.com/J4502-fs18/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Sept. 4|[A2: Meet with group, create group channel](https://github.com/J4502-fs18/class/wiki/Assignment-%232:-Meet-with-group,-create-channel)|10|
 |Sept. 1|[A3: Your first site](https://github.com/J4502-FS18/class/wiki/Assignment-%233:-Build-Your-First-Website)|25|
-|Sept. 6|[A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
+|Sept. 11|[A4: HTML and CSS quiz](https://github.com/J4502-fs18/class/wiki/Assignment-%234:-HTML-and-CSS-quiz)|25|
 |Sept. 17|[A5: Styles, type and color](https://github.com/J4502-fs18/class/wiki/Assignment-%235:-Type-and-color)|50|
 |Sept. 20|[A6: Creative brief and style guide](https://github.com/J4502-fs18/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
 |Sept. 27|[A7: Storyboards and Mockups](https://github.com/J4502-fs18/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|75|
