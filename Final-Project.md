@@ -6,7 +6,9 @@ The final draft of your site should incorporate all the feedback you've gotten u
 
 This assignment is due during our class final time. **Attendance at the final is mandatory. You may only be excused from the final due to another scheduled final at the same time.**
 
-Rob's class final: Tuesday, December 11, 12:30-2:30 p.m.
+Elizabeth's class final: 10 a.m. Monday, Dec. 10.
+
+Rob's class final: 12:30-2:30 p.m. Tuesday, Dec. 11
 
 ### Points possible
 
