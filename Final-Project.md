@@ -6,6 +6,8 @@ The final draft of your site should incorporate all the feedback you've gotten u
 
 This assignment is due during our class final time. **Attendance at the final is mandatory. You may only be excused from the final due to another scheduled final at the same time.**
 
+Rob's class final: Tuesday, December 11, 12:30-2:30 p.m.
+
 ### Points possible
 
 250, divided between an individual (150 points) and a group (100 points) grade. Every member of the group gets the same group grade; each member will get their own individual grade.
