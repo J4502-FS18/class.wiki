@@ -105,6 +105,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Flexbox and Grids, your layout’s best friends](https://aerolab.co/blog/flexbox-grids/)
 - [How to Build Complicated Grids using CSS Grid](https://danwebb.co/journal/how-to-build-complicated-grids-using-css-grid)
 - [Graduating to Grid (Rachel Andrew)](https://noti.st/rachelandrew/82K4t9/graduating-to-grid)
+- [Unlocking the Power of Grid Layout (Rachel Andrew)](https://noti.st/rachelandrew/Dcw6HA/unlocking-the-power-of-css-grid-layout)
 
 ## JavaScript 
 - [PlainJS](https://plainjs.com)
