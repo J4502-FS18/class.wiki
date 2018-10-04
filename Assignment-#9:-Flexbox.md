@@ -18,7 +18,6 @@ You may need to add additional content to your site to accomplish the required t
 
 ### You must include: 
 * A shift in the appearance of the navigation from mobile to desktop. If you have a vertical mobile menu, it should become a horizontal menu on desktop. If you use a small horizontal menu for mobile, you can right-align it with the header on desktop. Regardless, the user should see a change in the navigation from mobile to desktop.
-* An image that floats next to text in the main bar on desktop as opposed to stacked in the text on mobile.
 
 ### Grading:
 * All required content there (15 points)
