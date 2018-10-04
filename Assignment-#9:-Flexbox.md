@@ -12,7 +12,7 @@ This is due by noon on Monday, Oct. 8.
 
 ### Steps to take
 
-You'll continue to build off your individual styled site. You will implement Flexbox on your navigation, body and sidebar content.
+You'll continue to build off your individual styled site. You will implement Flexbox on your navigation.
 
 You may need to add additional content to your site to accomplish the required tasks. This can be lorem ipsum content or actual content to make it a site that is useful for you after this class ends (a portfolio site, for example).
 
