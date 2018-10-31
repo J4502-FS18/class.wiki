@@ -3,7 +3,7 @@
 It's common in any design environment to give and get feedback, so this will give you some experience on how to write feedback for your classmates. So this assignment will give you a chance to do that. You'll need to pay attention during the presentations to write good feedback. *These assignments will be shared with the groups, so keep that in mind.*
 
 ### Due date
-This assignment is due by 5 p.m. on Friday, Nov. 16.
+This assignment is due by 5 p.m. on Tuesday, Nov. 27.
 
 ### Points possible
 
