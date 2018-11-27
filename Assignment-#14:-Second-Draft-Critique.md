@@ -17,11 +17,26 @@ Here are the assignments. Remember this is an individual assignment, but we're a
 
 * TBA
 
+Homecoming critiques Right to Know
+
+RTK critiques Global Journalist
+
+Global critiques Progress
+
+Progress critiques Homecoming.
+
 Here are the class project websites:
 
 **Rob's class:**
 
-*TBA
+https://j4502-fs18.github.io/Global-Journalists/
+
+https://j4502-fs18.github.io/Right-to-Know/
+
+https://j4502-fs18.github.io/Homecoming/
+
+https://j4502-fs18.github.io/Progress-Awards/
+
 
 **Elizabeth's class:**
 
