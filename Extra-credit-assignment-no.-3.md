@@ -8,9 +8,10 @@ https://www.lireo.com/celebrating-web-standards-on-blue-beanie-day/
 
 Don't have one? Photoshop one on your head (there's a template in the link above). 
 
-2) Share it on social media with the hashtag #BlueBeanieDay and send a link to us via Canvas. 
+2) Share it on social media with the hashtag #BlueBeanieDay and send a link to us via Canvas by 5 p.m. on Saturday, Dec. 1. 
 
 Don't have social media? Just send us the image. 
 
-3) that's it!
+3) That's it. 
 
+You can earn up to 20 points extra credit for this assignment, and can complete two this semester. 
