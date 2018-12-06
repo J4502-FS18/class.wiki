@@ -172,7 +172,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
 
 ## Video Inspiration 
-- [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
+- [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/219302853)
 - [The Future Mundane](https://vimeo.com/139358108)
 - [Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
 
