@@ -150,6 +150,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Pirate Fishing Story](http://www.aljazeera.com/programmes/peopleandpower/2012/01/201212554311540797.html)
 
 ## Design Inspiration
+- [WWII in the Pacific (Google Earth)](https://earth.google.com/web/data=CiQSIhIgYzBjZDY0YzBjYmRhMTFlODlmNDYwNzE1NjE5ZDE0MWM)
 - [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
 - [New York on ICE](https://www.themarshallproject.org/2018/07/23/new-york-on-ice) *Contrast with:* 
 - [Every Last Drop](https://www.topic.com/every-last-drop)
