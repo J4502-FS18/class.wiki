@@ -8,7 +8,7 @@ This assignment is due during our class final time. **Attendance at the final is
 
 Elizabeth's class final: 10 a.m. Monday, Dec. 10.
 
-Rob's class final: 11:30-1:30 p.m. Tuesday, Dec. 11
+Rob's class final: 12:30-1:30 p.m. Tuesday, Dec. 11
 
 ### Points possible
 
