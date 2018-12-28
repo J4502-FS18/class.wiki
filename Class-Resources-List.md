@@ -13,6 +13,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
 - [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
+- [How Much of the Internet Is Fake? Turns Out, a Lot of It, Actually.](http://nymag.com/intelligencer/2018/12/how-much-of-the-internet-is-fake.html)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
